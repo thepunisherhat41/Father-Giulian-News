@@ -3,7 +3,7 @@
   "timezone": "America/Sao_Paulo",
   "updatedAt": "2026-12-12T11:38:00-03:00",
   "version": 4,
-  "editorialNote": "Edição em revisão 12/12/2026. Zona Leste omitida por falta de fato local verificado. Revisão visual e catálogo de mídia pendentes.",
+  "editorialNote": "Edição 12/12/2026 em revisão V6. Curadoria familiar e fatos classificados; mídia, build e Chromium pendentes. Zona Leste omitida por falta de fato local verificado.",
   "cards": [
     {
       "id": "papo",
@@ -81,7 +81,7 @@
         "A rotação é retrógrada.",
         "O ano venusiano dura cerca de 225 dias terrestres."
       ],
-      "visual": "planet",
+      "visual": "venus",
       "conceptId": "cur-espaco-20261212-new",
       "visualConceptId": "cur-espaco-20261212-draft",
       "eventDate": "2026-12-12",
