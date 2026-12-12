@@ -2,6 +2,8 @@ import edition from '../../../data/current-edition.json';
 import {NextRequest} from 'next/server';
 export const dynamic='force-dynamic';
 const paths:Record<string,string>={
+'rain':'<path d="M130 305H430Q490 305 480 250Q475 200 415 195Q380 125 315 160Q240 105 195 185Q120 185 100 240Q85 305 130 305Z"/><path d="M180 350L155 410M255 350L230 410M330 350L305 410M405 350L380 410M110 465Q280 430 450 465"/>',
+'venus':'<circle cx="280" cy="310" r="170"/><path d="M130 260Q210 220 290 260T430 260M115 325Q195 290 285 325T445 325M150 395Q240 360 330 390T410 390"/>',
 'memory-jar':'<path d="M165 220H395V450Q395 490 350 490H210Q165 490 165 450Z"/><rect x="152" y="175" width="256" height="50" rx="12"/><path d="M235 385Q205 325 245 295Q275 275 285 315Q325 268 350 310Q366 347 280 405Z"/>',
 'photos':'<rect x="97" y="194" width="210" height="255" rx="8" transform="rotate(-12 202 320)"/><rect x="245" y="190" width="215" height="260" rx="8" transform="rotate(12 352 320)"/><circle cx="350" cy="285" r="32"/><path d="M275 393L340 330L385 364L425 315"/>',
 'coral':'<path d="M275 470V300M275 355L220 278L185 235M220 278L235 215M275 330L350 270L382 212M350 270L360 315M275 400L185 365L140 300M185 365L190 425M275 435L375 365L430 385M375 365L395 305M270 285L270 205"/>',
