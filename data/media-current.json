@@ -1,0 +1,33 @@
+{
+  "editionDate": "2026-12-12",
+  "photos": {
+    "gravidez": {
+      "title": "File:Pregnant woman holding her belly - 20387110582.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pregnant_woman_holding_her_belly_-_20387110582.jpg/960px-Pregnant_woman_holding_her_belly_-_20387110582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Pregnant_woman_holding_her_belly_-_20387110582.jpg",
+      "credit": "Juanedc · CC BY 2.0",
+      "license": "CC BY 2.0"
+    },
+    "tempo": {
+      "title": "File:Parque Ibirapuera with the skyline of São Paulo in the background.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Parque_Ibirapuera_with_the_skyline_of_S%C3%A3o_Paulo_in_the_background.jpg/960px-Parque_Ibirapuera_with_the_skyline_of_S%C3%A3o_Paulo_in_the_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Parque_Ibirapuera_with_the_skyline_of_S%C3%A3o_Paulo_in_the_background.jpg",
+      "credit": "Slyronit · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "games": {
+      "title": "File:PS5 Controller 7.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/PS5_Controller_7.jpg/960px-PS5_Controller_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:PS5_Controller_7.jpg",
+      "credit": "InclusiveGameLab · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "appsec": {
+      "title": "File:Coding Shots Annual Plan high res-5.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Coding_Shots_Annual_Plan_high_res-5.jpg/960px-Coding_Shots_Annual_Plan_high_res-5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg",
+      "credit": "Matthew (WMF) · CC BY-SA 3.0",
+      "license": "CC BY-SA 3.0"
+    }
+  }
+}
