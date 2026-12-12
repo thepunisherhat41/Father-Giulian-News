@@ -9,9 +9,12 @@ test('all edition cards and reader media on mobile',async({page})=>{
  mkdirSync('artifacts',{recursive:true});
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base,{waitUntil:'domcontentloaded'});
- const shell=page.locator('[data-ui-theme="father-platform-v7"]');
+ const shell=page.locator('[data-ui-theme="father-briefing-v8"]');
  await expect(shell).toBeVisible();
  expect(await shell.getAttribute('data-edition-date')).toBe(edition.editionDate);
+ await expect(page.getByRole('region',{name:'Resumo das notícias'})).toBeVisible();
+ await expect(page.locator('.fp-kpis')).toHaveCount(0);
+ await page.getByRole('button',{name:'Ver edição completa →'}).click();
  const cards=page.locator('article[data-card-id]');
  await expect(cards).toHaveCount(edition.cards.length);
  const audit=[];
@@ -40,6 +43,7 @@ test('all edition cards and reader media on mobile',async({page})=>{
 });
 test('search, save, family, radio, quiz and Reels',async({page})=>{
  await page.goto(base,{waitUntil:'domcontentloaded'});
+ await page.getByRole('button',{name:'Ver edição completa →'}).click();
  const search=page.getByRole('searchbox',{name:'Buscar assuntos'});
  await search.fill('sertanejo');
  const radio=page.locator('article[data-card-id="sertanejo"]');
@@ -60,6 +64,7 @@ test('search, save, family, radio, quiz and Reels',async({page})=>{
  await dialog.getByRole('button',{name:q.quiz.options[q.quiz.answer],exact:true}).click();
  await expect(dialog.getByRole('status')).toContainText('Acertou!');
  await dialog.getByRole('button',{name:'Fechar detalhes'}).click();
+ await page.getByRole('navigation',{name:'Navegação principal'}).getByRole('button',{name:'Início'}).click();
  await page.getByRole('button',{name:'Modo Reels'}).click();
  await expect(page.locator('.fm-reels-mode')).toBeVisible();
  await dialog.getByRole('button',{name:'Próxima →'}).click();
@@ -72,13 +77,13 @@ test('search, save, family, radio, quiz and Reels',async({page})=>{
  await expect(page.locator('article[data-card-id]')).toHaveCount(1);
  await expect(page.locator('article[data-card-id="sertanejo"]')).toBeVisible();
  await page.getByRole('button',{name:'Alternar tema'}).click();
- await expect(page.locator('.fm-night')).not.toBeVisible();
+ await expect(page.locator('.fm-night')).toBeVisible();
 });
 test('desktop and small screen layout',async({page})=>{
  mkdirSync('artifacts',{recursive:true});
  for(const viewport of [{width:1440,height:900},{width:320,height:640}]){
   await page.setViewportSize(viewport);await page.goto(base,{waitUntil:'domcontentloaded'});
-  await expect(page.locator('.fm-highlights')).toBeVisible();
+  await expect(page.locator('.fb-briefing')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.screenshot({path:'artifacts/magazine-'+viewport.width+'.png',animations:'disabled'});
  }
