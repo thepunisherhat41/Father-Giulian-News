@@ -1,3 +1,3 @@
-import NewsReels from '@/components/NewsReels';
+import FatherMagazine from '@/components/FatherMagazine';
 import edition from '@/data/current-edition.json';
-export default function HomePage(){return <NewsReels edition={edition} />;}
+export default function HomePage(){return <FatherMagazine edition={edition}/>;}
