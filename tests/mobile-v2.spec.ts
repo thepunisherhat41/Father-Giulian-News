@@ -9,7 +9,7 @@ test('all edition cards and reader media on mobile',async({page})=>{
  mkdirSync('artifacts',{recursive:true});
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base,{waitUntil:'domcontentloaded'});
- const shell=page.locator('[data-ui-theme="father-magazine-v6"]');
+ const shell=page.locator('[data-ui-theme="father-platform-v7"]');
  await expect(shell).toBeVisible();
  expect(await shell.getAttribute('data-edition-date')).toBe(edition.editionDate);
  const cards=page.locator('article[data-card-id]');
@@ -66,8 +66,13 @@ test('search, save, family, radio, quiz and Reels',async({page})=>{
  await expect(dialog.getByRole('heading',{name:edition.cards[1].title,exact:true})).toBeVisible();
  await page.keyboard.press('Escape');
  await expect(dialog).not.toBeVisible();
+ await page.getByRole('button',{name:'Abrir menu'}).click();
+ await expect(page.getByRole('complementary',{name:'Menu lateral'})).toHaveClass(/fp-open/);
+ await page.getByRole('navigation',{name:'Módulos'}).getByRole('button',{name:/Rádio do vô/}).click();
+ await expect(page.locator('article[data-card-id]')).toHaveCount(1);
+ await expect(page.locator('article[data-card-id="sertanejo"]')).toBeVisible();
  await page.getByRole('button',{name:'Alternar tema'}).click();
- await expect(page.locator('.fm-night')).toBeVisible();
+ await expect(page.locator('.fm-night')).not.toBeVisible();
 });
 test('desktop and small screen layout',async({page})=>{
  mkdirSync('artifacts',{recursive:true});
