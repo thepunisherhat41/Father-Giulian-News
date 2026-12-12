@@ -3,7 +3,7 @@
   "timezone": "America/Sao_Paulo",
   "updatedAt": "2026-12-12T11:38:00-03:00",
   "version": 4,
-  "editorialNote": "Rascunho editorial de 12/12/2026. Não promover: catálogo visual diário e Chromium QA ainda pendentes. Guias e retrospectivas não são fatos novos; datas dos fatos explicitadas. Zona Leste e Mundo omitidos por falta de verificação suficiente nesta edição.",
+  "editorialNote": "Edição em revisão 12/12/2026. Zona Leste omitida por falta de fato local verificado. Revisão visual e catálogo de mídia pendentes.",
   "cards": [
     {
       "id": "papo",
@@ -205,11 +205,12 @@
       "id": "brasil",
       "group": "Brasil",
       "type": "ATUALIZAÇÃO",
-      "title": "Entenda a emenda do ajuste fiscal",
-      "summary": "O Congresso promulgou a EC 143 em 11/12; reportagens de hoje explicam mudanças na contenção de despesas.",
+      "title": "Ajuste fiscal: os destaques dos jornais neste sábado",
+      "summary": "As capas de 12/12 avaliam a aprovação do pacote fiscal e os desafios das próximas medidas.",
       "details": [
-        "O fato ocorreu na sexta-feira.",
-        "Acompanhe as regras e os efeitos concretos da emenda."
+        "A aprovação ocorreu durante a semana.",
+        "As estimativas de impacto variam.",
+        "Acompanhe a implementação."
       ],
       "visual": "brazil",
       "conceptId": "brasil-20261212-new",
@@ -218,36 +219,59 @@
       "news": true,
       "sources": [
         {
-          "label": "Jornal de Brasília — 12/12",
-          "url": "https://jornaldebrasilia.com.br/noticias/economia/pacote-de-ajuste-fiscal-preve-cortes-de-gastos-e-mudancas-na-cobranca-de-impostos/"
-        },
-        {
-          "label": "Agência Brasil — 11/12",
-          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0"
+          "label": "Paraíba Online — 12/12",
+          "url": "https://paraibaonline.com.br/brasil/2026/12/12/o-que-tem-nas-capas-dos-jornais-do-brasil-neste-sabado-12-12/"
         }
       ],
       "layout": "spotlight",
       "reportedAt": "2026-12-12"
     },
     {
+      "id": "mundo",
+      "group": "Mundo",
+      "type": "GUIA",
+      "title": "EUA: Congresso aprova financiamento para evitar paralisação",
+      "summary": "Reportagem de 12/12 informa aprovação de texto para manter a maioria das agências federais em funcionamento até 19 de março.",
+      "details": [
+        "Houve apoio de democratas e republicanos.",
+        "12/12 é a data da reportagem; data exata da votação ainda não confirmada nesta apuração."
+      ],
+      "visual": "globe",
+      "conceptId": "world-us-funding-20261212",
+      "visualConceptId": "world-globe-20261212",
+      "eventDate": "2026-12-12",
+      "news": false,
+      "sources": [
+        {
+          "label": "Folha — 12/12",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/congresso-dos-eua-aprova-lei-de-financiamento-para-evitar-paralisacao-do-governo.shtml"
+        }
+      ],
+      "layout": "guide"
+    },
+    {
       "id": "politica",
       "group": "Política",
-      "type": "ATUALIZAÇÃO",
-      "title": "Congresso: balanço da semana legislativa",
-      "summary": "Reportagem de hoje resume as votações do pacote fiscal e as discussões sobre tributação de serviços digitais.",
+      "type": "APURAÇÃO/REPORTAGEM",
+      "title": "Novo governo: expectativa de anúncio de ministros",
+      "summary": "Reportagens deste sábado apontam expectativa de divulgação de novos nomes da Esplanada.",
       "details": [
-        "As votações ocorreram durante a semana.",
-        "Não confunda aprovação de texto com implementação imediata."
+        "Acompanhe a confirmação oficial.",
+        "Não trate nomes cotados como nomeações formalizadas."
       ],
       "visual": "ballot",
       "conceptId": "politica-20261212-new",
       "visualConceptId": "politica-20261212-draft",
-      "eventDate": "2026-12-11",
+      "eventDate": "2026-12-12",
       "news": true,
       "sources": [
         {
-          "label": "TELETIME — 12/12",
-          "url": "https://teletime.com.br/12/12/2026/na-reta-final-congresso-tem-movimentacao-intensa/"
+          "label": "SBT News — 12/12",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/aliados-esperam-que-lula-anuncie-ministros-neste-sabado-12"
+        },
+        {
+          "label": "R7 — 12/12",
+          "url": "https://noticias.r7.com/brasilia/lula-deve-anunciar-novos-ministros-em-live-neste-sabado-saiba-quem-sao-os-mais-cotados-12122026/"
         }
       ],
       "layout": "spotlight",
@@ -284,11 +308,12 @@
       "id": "corinthians",
       "group": "Corinthians",
       "type": "GUIA",
-      "title": "Radar do Timão: situação contratual de André",
-      "summary": "Em 11/12, o Corinthians obteve liminar suspendendo a liberação imediata do volante. A decisão é provisória.",
+      "title": "Timão: pagamentos parciais e impasse com jogadores",
+      "summary": "Em 11/12, o clube pagou parte dos salários atrasados e obteve decisão provisória preservando o vínculo de André. Yuri Alberto obteve liminar de liberação, segundo o UOL.",
       "details": [
-        "Último fato confirmado em 11/12.",
-        "Não há confirmação de desfecho definitivo nesta apuração."
+        "O pagamento foi parcial.",
+        "A situação judicial pode mudar.",
+        "Fatos de sexta-feira, não novidades de sábado."
       ],
       "visual": "football",
       "conceptId": "corinthians-20261212-new",
@@ -297,8 +322,12 @@
       "news": false,
       "sources": [
         {
-          "label": "ge — 11/12",
-          "url": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/11/corinthians-consegue-liminar-para-suspender-liberacao-imediata-do-volante-andre.ghtml"
+          "label": "UOL — 11/12",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/corinthians-pagamento-salario-elenco.ghtm"
+        },
+        {
+          "label": "UOL — caso André",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/11/corinthians-reverte-liminar-e-mantem-contrato-com-o-volante-andre.ghtm"
         }
       ],
       "layout": "spotlight"
@@ -343,12 +372,12 @@
       "id": "sertanejo",
       "group": "Sertanejo da Roça",
       "type": "GUIA",
-      "title": "Especial do vô da Bruna: dez modões e viola caipira",
-      "summary": "Homenagem ao sertanejo raiz: Tião Carreiro e Pardinho, Tonico e Tinoco, Liu e Léu e outras duplas clássicas.",
+      "title": "Rádio do vô da Bruna: dez modões para relembrar",
+      "summary": "Uma seleção de sertanejo raiz e viola caipira que atravessa gerações.",
       "details": [
-        "Rei do Gado; Chico Mineiro; Boiadeiro Errante; Terra Roxa; Pagode em Brasília.",
-        "Saudade da Minha Terra; O Menino da Porteira; Cabocla Tereza; Tristeza do Jeca; Telefone Mudo.",
-        "Agenda de 12/12: Campo Silva, sertanejo e moda de viola às 14h em Várzea Paulista. Evento anunciado, não confirmado como realizado."
+        "Tião Carreiro e Pardinho — Rei do Gado, Terra Roxa e Pagode em Brasília.",
+        "Tonico e Tinoco — Chico Mineiro, Cabocla Tereza e Tristeza do Jeca.",
+        "Liu e Léu — Boiadeiro Errante; Belmonte e Amaraí — Saudade da Minha Terra; Sérgio Reis — O Menino da Porteira; Trio Parada Dura — Telefone Mudo."
       ],
       "visual": "guitar",
       "conceptId": "sertanejo-20261212-new",
@@ -359,18 +388,6 @@
         {
           "label": "Dicionário Cravo Albin — Tião Carreiro",
           "url": "https://dicionariompb.com.br/artista/tiao-carreiro/"
-        },
-        {
-          "label": "Dicionário Cravo Albin — Tonico e Tinoco",
-          "url": "https://dicionariompb.com.br/grupo/tonico-e-tinoco/"
-        },
-        {
-          "label": "Agenda Campo Silva",
-          "url": "https://www.varzeafacil.com.br/agenda/evento/86-campo-silva-sertanejo-e-moda-de-viola"
-        },
-        {
-          "label": "Ouvir modões no YouTube",
-          "url": "https://www.youtube.com/results?search_query=sertanejo+raiz+Tiao+Carreiro+Pardinho+Tonico+Tinoco"
         }
       ],
       "layout": "guide"
@@ -379,23 +396,19 @@
       "id": "games",
       "group": "Games",
       "type": "GUIA",
-      "title": "GTA VI: retrospectiva do Game Awards",
-      "summary": "O prêmio de Jogo do Ano foi anunciado na cerimônia de 10/12, conforme a página oficial.",
+      "title": "Sessão gamer: um desafio cooperativo",
+      "summary": "Escolha uma missão curta e divirta-se em dupla.",
       "details": [
-        "Não é uma premiação nova do dia 12.",
-        "Confira os vencedores oficiais."
+        "Defina uma duração.",
+        "Ajuste os controles.",
+        "Faça pausas."
       ],
       "visual": "gamepad",
       "conceptId": "games-20261212-new",
       "visualConceptId": "games-20261212-draft",
-      "eventDate": "2026-12-10",
+      "eventDate": "2026-12-12",
       "news": false,
-      "sources": [
-        {
-          "label": "The Game Awards",
-          "url": "https://thegameawards.com/winners/game-of-the-year"
-        }
-      ],
+      "sources": [],
       "layout": "guide"
     },
     {
@@ -453,21 +466,22 @@
       "id": "security-briefing",
       "group": "Security Briefing",
       "type": "GUIA",
-      "title": "IIS: prioridade de revisão no fim de semana",
-      "summary": "A Microsoft publicou atualização emergencial em 10/12 para CVE-2026-105519, com exploração ativa.",
+      "title": "Microsoft: correção emergencial sob exploração ativa",
+      "summary": "A Reuters reportou atualização emergencial para CVE-2026-105519.",
       "details": [
-        "Verifique ativos expostos, patches e evidências de comprometimento.",
-        "Não classifique este advisory de 10/12 como descoberta de hoje."
+        "Divulgação de 10/12, não de hoje.",
+        "Verifique patches e ativos expostos.",
+        "Investigue sinais de comprometimento."
       ],
       "visual": "radar",
       "conceptId": "security-briefing-20261212-new",
       "visualConceptId": "security-briefing-20261212-draft",
-      "eventDate": "2026-12-12",
+      "eventDate": "2026-12-10",
       "news": false,
       "sources": [
         {
-          "label": "MSRC — 10/12",
-          "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+          "label": "Reuters — 10/12",
+          "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
         }
       ],
       "layout": "guide"
