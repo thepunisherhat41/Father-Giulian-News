@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useMemo,useState} from 'react';
 import './father-magazine-v6.css';
+import media from '@/data/media-current.json';
 type Source={label:string;url:string};
 type Quiz={question:string;options:string[];answer:number;explanation:string};
 type Card={id:string;group:string;type:string;title:string;summary:string;details:string[];visual:string;eventDate:string;news:boolean;sources:Source[];quiz?:Quiz;layout?:string;questXp?:number;reportedAt?:string};
@@ -14,7 +15,8 @@ const today=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{tim
 const norm=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const icon=(c:Card)=>c.id==='sertanejo'?'♪':families.includes(c.id)?'♥':c.quiz?'✦':tech.includes(c.id)?'⌘':news.includes(c.id)?'◉':'↗';
 const art=(c:Card)=>'/api/art?id='+encodeURIComponent(c.id);
-function Picture({card}:{card:Card}){return <img src={art(card)} alt={'Ilustração editorial: '+card.group} loading="lazy" decoding="async" width={720} height={1280}/>;}
+const photos=media.photos as Record<string,{url:string;source:string;credit:string;title:string}>;
+function Picture({card}:{card:Card}){const [failed,setFailed]=useState(false);const photo=photos[card.id];return <img src={photo&&!failed?photo.url:art(card)} alt={photo&&!failed?'Foto de arquivo: '+card.group:'Ilustração editorial: '+card.group} data-media-kind={photo&&!failed?'photo':'illustration'} loading="lazy" decoding="async" referrerPolicy="no-referrer" width={720} height={1280} onError={()=>setFailed(true)}/>;}
 export default function FatherMagazine({edition}:{edition:Edition}){
  const cards=edition.cards;
  const [section,setSection]=useState<Section>('Tudo'),[query,setQuery]=useState(''),[saved,setSaved]=useState<string[]>([]),[read,setRead]=useState<string[]>([]),[done,setDone]=useState<string[]>([]),[night,setNight]=useState(false),[selected,setSelected]=useState<string|null>(null),[reels,setReels]=useState(false),[answers,setAnswers]=useState<Record<string,number>>({}),[localDay,setLocalDay]=useState(edition.editionDate),[ready,setReady]=useState(false);
@@ -48,6 +50,6 @@ export default function FatherMagazine({edition}:{edition:Edition}){
  {active.id==='sertanejo'&&<div className="fm-playlist"><h3>Dez clássicos do modão</h3>{radio.map(([song,artist],i)=><a key={song} href={'https://www.youtube.com/results?search_query='+encodeURIComponent(song+' '+artist)} target="_blank" rel="noopener noreferrer"><span>{String(i+1).padStart(2,'0')}</span><div><b>{song}</b><small>{artist}</small></div><span>▶</span></a>)}<small>Links de busca para ouvir gravações; não são reprodução incorporada.</small></div>}
  {active.quiz&&<div className="fm-quiz"><h3>{active.quiz.question}</h3>{active.quiz.options.map((o,i)=><button key={i} aria-pressed={answers[active.id]===i} onClick={()=>setAnswers(v=>({...v,[active.id]:i}))}>{o}</button>)}{answers[active.id]!==undefined&&<p role="status">{answers[active.id]===active.quiz.answer?'Acertou!':'Tente novamente.'} {active.quiz.explanation}</p>}</div>}
  {active.layout==='quest'&&<button className="fm-primary" onClick={()=>setDone(v=>v.includes(active.id)?v:[...v,active.id])}>{done.includes(active.id)?'✓ Missão concluída':'Concluir missão'}</button>}
- <div className="fm-reader-actions"><button onClick={()=>toggle(active.id)}>{saved.includes(active.id)?'★ Salvo':'☆ Salvar'}</button><button onClick={()=>share(active)}>↗ Compartilhar</button></div><h3>Fontes</h3>{active.sources.length?active.sources.map(s=><a className="fm-source" key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>):<p>Curadoria ou atividade editorial.</p>}</div></div><div className="fm-reader-nav"><button disabled={idx===0} onClick={()=>step(-1)}>← Anterior</button><button onClick={()=>setReels(v=>!v)}>{reels?'Leitura':'Reels'}</button><button disabled={idx===cards.length-1} onClick={()=>step(1)}>Próxima →</button></div></section></div>}
+ <div className="fm-reader-actions"><button onClick={()=>toggle(active.id)}>{saved.includes(active.id)?'★ Salvo':'☆ Salvar'}</button><button onClick={()=>share(active)}>↗ Compartilhar</button></div><h3>Fontes</h3>{photos[active.id]&&<a className="fm-source" href={photos[active.id].source} target="_blank" rel="noopener noreferrer">Foto de arquivo: {photos[active.id].credit}</a>}{active.sources.length?active.sources.map(s=><a className="fm-source" key={s.url} href={s.url} target="_blank" rel="noopener noreferrer">{s.label} ↗</a>):<p>Curadoria ou atividade editorial.</p>}</div></div><div className="fm-reader-nav"><button disabled={idx===0} onClick={()=>step(-1)}>← Anterior</button><button onClick={()=>setReels(v=>!v)}>{reels?'Leitura':'Reels'}</button><button disabled={idx===cards.length-1} onClick={()=>step(1)}>Próxima →</button></div></section></div>}
  </div>;
 }
