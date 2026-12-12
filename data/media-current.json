@@ -28,6 +28,62 @@
       "source": "https://commons.wikimedia.org/wiki/File:Coding_Shots_Annual_Plan_high_res-5.jpg",
       "credit": "Matthew (WMF) · CC BY-SA 3.0",
       "license": "CC BY-SA 3.0"
+    },
+    "sertanejo": {
+      "title": "File:Viola Caipira.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viola_Caipira.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:Viola_Caipira.jpg",
+      "credit": "Gleysielle de Aquino · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "cur-espaco": {
+      "title": "File:Venus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Venus.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:Venus.jpg",
+      "credit": "NASA · Public domain",
+      "license": "Public domain"
+    },
+    "cur-natureza": {
+      "title": "File:Octopus vulgaris 01 by-dpc.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Octopus_vulgaris_01_by-dpc.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_01_by-dpc.jpg",
+      "credit": "David Pérez (DPC) · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "brasil": {
+      "title": "File:Congresso nacional Brasília.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Congresso_nacional_Bras%C3%ADlia.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:Congresso_nacional_Bras%C3%ADlia.jpg",
+      "credit": "Juniorseropedica · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "mundo": {
+      "title": "File:The US Capitol.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_US_Capitol.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:The_US_Capitol.jpg",
+      "credit": "TheUnicornPhotographer · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "motos": {
+      "title": "File:Motorbike on a rainy day.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Motorbike_on_a_rainy_day.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:Motorbike_on_a_rainy_day.jpg",
+      "credit": "Yeluma Ntali · CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0"
+    },
+    "mecanica": {
+      "title": "File:Car windshield wiper displayed.jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Car_windshield_wiper_displayed.jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:Car_windshield_wiper_displayed.jpg",
+      "credit": "Shixart1985 · CC BY 2.0",
+      "license": "CC BY 2.0"
+    },
+    "corinthians": {
+      "title": "File:NeoQuimicaArena (1).jpg",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NeoQuimicaArena_(1).jpg?width=960",
+      "source": "https://commons.wikimedia.org/wiki/File:NeoQuimicaArena_(1).jpg",
+      "credit": "FotografoWallacyFerrari · CC BY 4.0",
+      "license": "CC BY 4.0"
     }
   }
 }
